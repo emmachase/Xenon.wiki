@@ -1,3 +1,7 @@
+This page is still under construction, for more complete information, refer to the [examples](https://github.com/incinirate/Xenon/tree/master/examples).
+
+***
+
 The valid top level elements are as follows:
 * [table](#table)
 * [header](#header-aside-details)
