@@ -4,9 +4,11 @@ Here you will find documentation on the specifics about Xenon's layout system, a
 
 # Getting Started
 
+**Detailed install instructions are available [here](install).**
+
 Installing Xenon is as easy as grabbing the latest release from the [releases tab](https://github.com/incinirate/Xenon/releases), all required libraries are bundled together in the release for your convenience. Alternatively use the updater script: `pastebin run R9YdyMAM startup.lua`
 
-To start using Xenon, you'll need 3 things, a `.config` file, a `layout.html`, and a `styles.css` file. You can get the [example config here](https://github.com/incinirate/Xenon/blob/master/examples/.config). And you can start by grabbing a `layout.html` and `styles.css` from any one of the [examples](https://github.com/incinirate/Xenon/tree/master/examples). Detailed install instructions are available [here](install).
+To start using Xenon, you'll need 3 things, a `.config` file, a `layout.html`, and a `styles.css` file. You can get the [example config here](https://github.com/incinirate/Xenon/blob/master/examples/.config). And you can start by grabbing a `layout.html` and `styles.css` from any one of the [examples](https://github.com/incinirate/Xenon/tree/master/examples).
 
 You can check out some of the high quality premade layouts in the [examples section](examples).
 
