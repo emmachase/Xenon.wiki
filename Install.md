@@ -3,10 +3,10 @@
     * Download the latest release of Xenon from the [releases tab](https://github.com/incinirate/Xenon/releases) and save it as `startup.lua` on your turtle
     * **Or,** run `pastebin run R9YdyMAM startup.lua`
 2. Download the example configuration file
-    * Run `wget https://raw.githubusercontent.com/incinirate/Xenon/master/examples/.config`
+    * Run `wget https://raw.githubusercontent.com/incinirate/Xenon/master/examples/config.lua`
 3. Connect your monitor and chest(s) to the turtle.
 4. Modify config to suit your needs
-    1. Open the config, `edit .config`
+    1. Open the config, `edit config.lua`
     2. Required changes:
         1. Change `name` to the Krist Name you wish to use, for example, if you want people to buy from `item@domain.kst`, you would set `name` to `domain`
         2. Change `pkey` to the private-key of the address that owns your domain.
