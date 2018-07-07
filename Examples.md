@@ -5,6 +5,13 @@ This example is a slight redesign of the [Classic](#classic) layout, this is don
 
 ![Modern Example](https://i.inci.ninja/PKj6yq.png)
 
+# Red
+This example was inspired by the Reich stores on SwitchCraft, although it doesn't fully follow their design, most notably the fact that Reich stores stick to the default palette whereas this example is tweaked to be a bit more pleasing to the eye.
+
+**Source: [layout.html](https://github.com/incinirate/Xenon/blob/master/examples/red/layout.html) | [styles.css](https://github.com/incinirate/Xenon/blob/master/examples/red/styles.css)**
+
+![Red Example](https://i.would.download/a-top.png)
+
 # Classic
 This example is the original layout implementation Xenon was designed for, this example is not recommended to be used on small monitors, as it **requires at least 4 monitor-lengths in width to look normal.**
 
