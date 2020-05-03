@@ -10,7 +10,7 @@
     2. Required changes:
         1. Change `name` to the Krist Name you wish to use, for example, if you want people to buy from `item@domain.kst`, you would set `name` to `domain`
         2. Change `pkey` to the private-key of the address that owns your domain.
-            * If you wish to use your raw private-key, but only know the Krist Wallet format's password (most people), you can find your private key by using [this tool](https://kristwallet-privatekey.lemmmy.pw/).
+            * If you wish to use your raw private-key, but only know the Krist Wallet format's password (most people), you can find your private key by using [this tool](https://pkey.its-em.ma/).
             * If you **really** want to use _just_ your KristWallet password, you must set `pkeyFormat` to `kwallet` (Not Recommended).
         3. If you wish to have the storage chest directly adjacent to the turtle (left, top, etc.), then you must use the `chest` config option to specify this direction.
         4. If you wish to have a chest on a wired network, setting `chest` or `chests` is optional, but recommended.
