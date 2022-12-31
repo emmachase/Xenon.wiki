@@ -1,7 +1,7 @@
 # Installation
 1. Get the latest version of Xenon, either:
     * Download the latest release of Xenon from the [releases tab](https://github.com/incinirate/Xenon/releases) and save it as `startup.lua` on your turtle
-    * **Or,** run `pastebin run R9YdyMAM startup.lua`
+    * **Or,** if you're on SwitchCraft, run `pastebin run FTTBFDmZ9V startup.lua`
 2. Download the example configuration file
     * Run `wget https://raw.githubusercontent.com/incinirate/Xenon/master/examples/config.lua`
 3. Connect your monitor and chest(s) to the turtle.
