@@ -14,7 +14,7 @@ If you wish to quickly edit the layout without any of the shop functionality bei
 
 You can check out some of the high quality premade layouts in the [examples section](examples).
 
-And of course, it is highly encouraged for you to poke around the examples, and create your own beautiful, yet functional layouts and styles. Additionally, all of the information regarding available [style rules](styles) and [elements](elements) should be available here in this wiki.
+And of course, it is highly encouraged for you to poke around the examples and create your own layouts and styles. Additionally, all of the information regarding available [style rules](styles) and [elements](elements) should be available here in this wiki.
 
 # Building Xenon
 
