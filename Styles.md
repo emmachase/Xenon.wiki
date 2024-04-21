@@ -18,7 +18,7 @@ Table Of Contents:
     * [left](#left)
     * [right](#right)
     * [flex](#flex)
-* [Psuedo-Selectors](#psuedo-selectors)
+* [Pseudo-Selectors](#psuedo-selectors)
     * [:nth-child(An + B)](#nth-childan--b)
 * [Value Types](#value-types)
     * [Number](#number)
